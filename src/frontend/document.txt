@@ -1,0 +1,23 @@
+src/
+├── common/
+│   ├── data/
+│   │   ├── blogs.js
+│   │   └── works.js
+│   └── utils/
+│       └── formatDate.js
+├── components/
+│   ├── atoms/
+│   │   └── Button.jsx
+│   ├── molecules/
+│   │   └── Card.jsx
+│   ├── organisms/
+│   │   └── BlogList.jsx
+│   └── templates/
+│       └── Layout.jsx
+├── pages/
+│   ├── HomePage.jsx
+│   ├── BlogPage.jsx
+│   ├── BlogDetailPage.jsx
+│   ├── WorksPage.jsx
+│   └── WorksDetailPage.jsx
+└── App.jsx

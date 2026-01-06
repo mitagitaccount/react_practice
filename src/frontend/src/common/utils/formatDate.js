@@ -1,0 +1,5 @@
+// src/common/utils/formatDate.js
+export const formatDate = (dateStr) => {
+    const d = new Date(dateStr);
+    return d.toLocaleDateString();
+  };
